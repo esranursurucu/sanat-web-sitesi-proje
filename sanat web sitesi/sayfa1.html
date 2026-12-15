@@ -5,186 +5,256 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pastel Sanat</title>
     <link rel="icon" href="icon.webp">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400&family=Merriweather:ital,wght@1,400&family=Roboto+Slab:ital,wght@1,400&family=Lora:ital,wght@1,400&family=Cinzel:ital,wght@1,400&family=Raleway:ital,wght@1,400&family=Quicksand:ital,wght@1,400&family=Fira+Sans:ital,wght@1,400&family=Spectral:ital,wght@1,400&family=Bitter:ital,wght@1,400&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:ital,wght@1,400;1,700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
     <style>
-        body{
+        * {
+            box-sizing: border-box;
+        }
+        body {
             background-image: url(body.jpg);
             margin: 10px 0 0 0;
         }
-        header{
-            height: 80px;
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 84px;
             width: 98%;
-            border: 2px;
-            border-style: solid;
+            margin: 0 auto;
+            padding: 0 30px;
+            border: 2px solid rgb(220, 128, 179);
             background-color: #f2bae7;
-            border-color: rgb(220, 128, 179);
-            margin-left: 10px;
         }
-        header p{ 
-            font-family: Lucida Handwriting;
-            font-size: 50px;
-            margin-top: 10px;
-            margin-left: 330px;
+        header img {
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        header h1 {
+            font-family: "Lucida Handwriting", cursive;
+            font-size: 46px;
+            margin: 0;
             color: rgb(3, 30, 71);
             text-shadow: 2px 2px 5px #8000ff;
-            float: left;
         }
-      
-header .giris {
-   
-    color:black;/* Yazı rengi */
-    margin: 30px;
-    padding: 20px 20px;
-    width: 70px;
-    height: 50px;
-    border-radius: 5px;
-    font-size: 14px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease; /* Hover geçiş efekti */
-}
-
-        footer{
-            text-align: right;
-            background-color: #f2bae7;
-            padding-right: 20px;
-            padding-top: 16px ;
-            height: 71px;
-            font-style: italic;
-            font-weight: bold;
-            border: 2px;
-            border-color: rgb(220, 128, 179);
-            border-style: solid;
-        }
-        nav{
-            border: 2px;
-            border-color: rgb(220, 128, 179);
-            border-style: solid;
-            height: 500px;
-            width: 180px;
-            margin: 10px 0 10px 10px;
-            background-color: #f2bae7;
-            padding-left: 10px;
-            float: left;
-        }
-        span img{
-            width: 20px;
-            margin-top: 30px;
-            margin-right: 7px;
-        }
-        span b{
-            font-size: 19px;
-            font-style: italic;
-        }
-        .ozellik{
+        header .giris {
+            padding: 10px 18px;
+            border: 2px solid rgb(220, 128, 179);
+            border-radius: 6px;
             background-color: rgb(255, 181, 255);
-            width: 200px;
-            height: 200px;
-            margin: 20px;
-            float: left;
-            border: 2px;
-            border-color:rgb(220, 128, 179);
-            border-style: solid;
-        }
-        .ozellik img{
-            width: 180px;
-            height: 145px;
-            margin-left: 10px;
-            margin-top: 10px;
-        }
-        .ozellik p{
-            font-size: 17px;
+            color: black;
+            font-size: 14px;
             font-weight: bold;
-            text-align: center;
-            margin-top: 3px;
-            font-family: 'Cinzel', serif; font-style: italic;;
-
+            cursor: pointer;
+            transition: background-color 0.3s ease;
         }
-        li{
+        header .giris:hover {
+            background-color: #e69ad7;
+        }
+        .icerik-alani {
+            display: flex;
+            gap: 20px;
+            width: 98%;
+            margin: 10px auto;
+            align-items: flex-start;
+        }
+        nav {
+            width: 210px;
+            min-height: 500px;
+            flex-shrink: 0;
+            border: 2px solid rgb(220, 128, 179);
+            background-color: #f2bae7;
+            padding: 15px 12px;
+        }
+        .menu-baslik {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 20px;
             font-style: italic;
             font-weight: bold;
+            margin-bottom: 18px;
         }
-        a{
+        .menu-baslik img {
+            width: 20px;
+        }
+        .menu-grup {
+            margin-bottom: 14px;
+        }
+        .menu-grup strong {
+            display: block;
+            margin-left: 6px;
+            font-size: 17px;
+            font-style: italic;
+        }
+        nav ul {
+            margin: 6px 0 0 0;
+            padding-left: 22px;
+        }
+        nav li {
+            font-style: italic;
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+        a {
             text-decoration: none;
             color: black;
         }
-        header img{
-            width: 70px;
-            border-radius: 35px;
-            float: left;
-            margin: 5px 0 0 50px;
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .anasayfa-link {
+            display: inline-block;
+            margin: 10px 0 0 6px;
+            font-style: italic;
+            font-weight: bold;
+            font-size: 17px;
+        }
+        .galeri {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+            gap: 24px;
+            padding: 10px 10px 20px 10px;
+        }
+        .ozellik {
+            background-color: rgb(255, 181, 255);
+            border: 2px solid rgb(220, 128, 179);
+            padding: 10px;
+            text-align: center;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .ozellik:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 14px rgba(128, 0, 255, 0.2);
+        }
+        .ozellik img {
+            width: 100%;
+            height: 155px;
+            object-fit: cover;
+            display: block;
+        }
+        .ozellik p {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 10px 0 4px 0;
+            font-family: "Cinzel", serif;
+            font-style: italic;
+        }
+        footer {
+            width: 98%;
+            margin: 10px auto;
+            text-align: right;
+            background-color: #f2bae7;
+            padding: 14px 20px;
+            font-style: italic;
+            font-weight: bold;
+            border: 2px solid rgb(220, 128, 179);
         }
     </style>
 </head>
 <body>
-         <header>
-            <img src="icon.webp" alt="">
-        
-        <b><p>Pastel Sanat</p></b>
-        <div class="giris">Giriş Yap</div>
+    <header>
+        <img src="icon.webp" alt="Pastel Sanat Logo">
+        <h1>Pastel Sanat</h1>
+        <a href="#" class="giris">Giriş Yap</a>
     </header>
-   
-        <div style="clear: both;"></div>
-    <nav>
-        <span><img src="menu.png" alt="Menü Çubuğu"></span><span style="font-size: 20px; margin-top: 0px; font-style: italic;"><b>MENÜ</b></span>
-        <br><br>
-        <span style="margin: 10px 0 0 14px;"><b>Ressamlar</b>
-        <ul>
-            <a href="sayfa2.html"><li>Vincente Van Gogh</li></a>
-            <a href="#"><li>Leonardo Da Vinci</li></a>
-            <a href="#"><li>Rafaello Sanzio</li></a>
-            <a href="#"><li>Salvador Dali</li></a>
-        </ul>
-    </span>
-    <br>
-    <span style="margin: 10px 0 0 14px;"><b>Tablolar</b>
-        <ul>
-            <a href="#"><li>İnci Küpeli Kız</li></a>
-            <a href="#"><li>Yıldızlı Gece</li></a>
-            <a href="#"><li>Belleğin Azmi</li></a>
-        </ul>
-    </span>
-    <span style="margin: 10px 0 0 14px;"><b>Kitaplar</b>
-        <ul>
-            <a href="#"><li>Sanatın Öyküsü</li></a>
-            <a href="#"><li>Çağdaş Sanatın Sahterkarlığı</li></a>
-            <a href="#"><li>Retrospektif</li></a>
-        </ul>
-    </span>
-    <span style="margin: 10px 0 0 17px;"><b><a href="sayfa1.html">Ana Sayfa</a></b></span>
-    </nav>
-   <section style="float: left; height: 500px; margin-left: 40px; padding-top: 17px;">
-    <a href="sayfa3.html"><article class="ozellik">
-        <img src="Yıldızlı gece.jpg" alt="Yıldızlı Gece"> <p>Yıldızlı Gece</p>
-    </article></a>
-    <a href=""><article class="ozellik">
-        <img src="Monalisa.jpg" alt="Mona Lisa"> <p>Mona Lisa</p>
-    </article></a>
-    <a href="#"><article class="ozellik">
-        <img src="KapTer.jpg" alt="Kaplumbağa Terbiyecisi"> <p>Kaplumbağa Terbiyecisi</p>
-    </article></a>
-    <a href="#"><article class="ozellik">
-        <img src="Kafeterastagece.webp" alt="Kafe Terasta gece"> <p>Kafe Terasta Gece</p>
-    </article></a>
-    <article style="clear: both;"></article>
-    <a href="#"><article class="ozellik">
-        <img src="İn_küp_kız.jpg" alt="İnci Küpeli Kız"> <p>İnci Küpeli Kız</p>
-    </article></a>
-    <a href="#"><article class="ozellik">
-        <img src="15ayçiçeklivazo.jpg" alt="onbeş ayçiçekli vazo"> <p>Onbeş Ayçiçekli Vazo</p>
-    </article></a>
-    <a href="#"><article class="ozellik">
-        <img src="Otoportre.jpg" alt="Otoportre"> <p>Otoportre</p>
-    </article></a>
-    <a href="#"><article class="ozellik">
-        <img src="Gecemekan.jpeg" alt="çığlık"> <p>Gece Mekan</p>
-    </article></a>
-    <article style="clear: both;"></article>
-   </section>
-   <section style="clear: both;"></section>
+
+    <div class="icerik-alani">
+        <nav>
+            <div class="menu-baslik">
+                <img src="menu.png" alt="Menü Çubuğu">
+                <span>MENÜ</span>
+            </div>
+
+            <div class="menu-grup">
+                <strong>Ressamlar</strong>
+                <ul>
+                    <li><a href="sayfa2.html">Vincent van Gogh</a></li>
+                    <li><a href="#">Leonardo Da Vinci</a></li>
+                    <li><a href="#">Raffaello Sanzio</a></li>
+                    <li><a href="#">Salvador Dalí</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-grup">
+                <strong>Tablolar</strong>
+                <ul>
+                    <li><a href="#">İnci Küpeli Kız</a></li>
+                    <li><a href="sayfa3.html">Yıldızlı Gece</a></li>
+                    <li><a href="#">Belleğin Azmi</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-grup">
+                <strong>Kitaplar</strong>
+                <ul>
+                    <li><a href="#">Sanatın Öyküsü</a></li>
+                    <li><a href="#">Çağdaş Sanatın Sahtekarlığı</a></li>
+                    <li><a href="#">Retrospektif</a></li>
+                </ul>
+            </div>
+
+            <a href="sayfa1.html" class="anasayfa-link">Ana Sayfa</a>
+        </nav>
+
+        <main class="galeri">
+            <a href="sayfa3.html">
+                <article class="ozellik">
+                    <img src="Yıldızlı gece.jpg" alt="Yıldızlı Gece">
+                    <p>Yıldızlı Gece</p>
+                </article>
+            </a>
+            <a href="#">
+                <article class="ozellik">
+                    <img src="Monalisa.jpg" alt="Mona Lisa">
+                    <p>Mona Lisa</p>
+                </article>
+            </a>
+            <a href="#">
+                <article class="ozellik">
+                    <img src="KapTer.jpg" alt="Kaplumbağa Terbiyecisi">
+                    <p>Kaplumbağa Terbiyecisi</p>
+                </article>
+            </a>
+            <a href="#">
+                <article class="ozellik">
+                    <img src="Kafeterastagece.webp" alt="Kafe Terasta Gece">
+                    <p>Kafe Terasta Gece</p>
+                </article>
+            </a>
+            <a href="#">
+                <article class="ozellik">
+                    <img src="İn_küp_kız.jpg" alt="İnci Küpeli Kız">
+                    <p>İnci Küpeli Kız</p>
+                </article>
+            </a>
+            <a href="#">
+                <article class="ozellik">
+                    <img src="15ayçiçeklivazo.jpg" alt="Onbeş Ayçiçekli Vazo">
+                    <p>Onbeş Ayçiçekli Vazo</p>
+                </article>
+            </a>
+            <a href="#">
+                <article class="ozellik">
+                    <img src="Otoportre.jpg" alt="Otoportre">
+                    <p>Otoportre</p>
+                </article>
+            </a>
+            <a href="#">
+                <article class="ozellik">
+                    <img src="Gecemekan.jpeg" alt="Gece Mekan">
+                    <p>Gece Mekan</p>
+                </article>
+            </a>
+        </main>
+    </div>
+
     <footer>
-        &copy;Tüm Hakları Saklıdır. <br>iletişim: 545 012 67 55 <br>mail: pastelsanat@gmail.com
+        &copy; Tüm Hakları Saklıdır. <br>
+        İletişim: 545 012 67 55 <br>
+        Mail: pastelsanat@gmail.com
     </footer>
 </body>
 </html>
