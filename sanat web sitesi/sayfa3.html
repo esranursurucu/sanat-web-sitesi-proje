@@ -3,139 +3,220 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pastel Sanat</title>
+    <title>Pastel Sanat - Yıldızlı Gece</title>
     <link rel="icon" href="icon.webp">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400&family=Merriweather:ital,wght@1,400&family=Roboto+Slab:ital,wght@1,400&family=Lora:ital,wght@1,400&family=Cinzel:ital,wght@1,400&family=Raleway:ital,wght@1,400&family=Quicksand:ital,wght@1,400&family=Fira+Sans:ital,wght@1,400&family=Spectral:ital,wght@1,400&family=Bitter:ital,wght@1,400&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:ital,wght@1,400;1,700&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
     <style>
-        body{
+        * {
+            box-sizing: border-box;
+        }
+        body {
             background-image: url(body.jpg);
             margin: 10px 0 0 0;
         }
-        header{
-            height: 80px;
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 84px;
             width: 98%;
-            border: 2px;
-            border-style: solid;
+            margin: 0 auto;
+            padding: 0 30px;
+            border: 2px solid rgb(220, 128, 179);
             background-color: #f2bae7;
-            border-color: rgb(220, 128, 179);
-            margin-left: 10px;
         }
-        header p{ 
-            font-family: Lucida Handwriting;
-            font-size: 50px;
-            margin-top: 10px;
-            margin-left: 330px;
+        header img {
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        header h1 {
+            font-family: "Lucida Handwriting", cursive;
+            font-size: 46px;
+            margin: 0;
             color: rgb(2, 15, 35);
             text-shadow: 2px 2px 5px #8000ff;
-            float: left;
         }
-        footer{
-            text-align: right;
+        header .giris {
+            padding: 10px 18px;
+            border: 2px solid rgb(220, 128, 179);
+            border-radius: 6px;
+            background-color: rgb(255, 181, 255);
+            color: black;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        header .giris:hover {
+            background-color: #e69ad7;
+        }
+        .icerik-alani {
+            display: flex;
+            gap: 20px;
+            width: 98%;
+            margin: 10px auto;
+            align-items: flex-start;
+        }
+        nav {
+            width: 210px;
+            min-height: 500px;
+            flex-shrink: 0;
+            border: 2px solid rgb(220, 128, 179);
             background-color: #f2bae7;
-            padding-right: 20px;
-            padding-top: 16px ;
-            height: 71px;
+            padding: 15px 12px;
+        }
+        .menu-baslik {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 20px;
             font-style: italic;
             font-weight: bold;
-            border: 2px;
-            border-color: rgb(220, 128, 179);
-            border-style: solid;
+            margin-bottom: 18px;
         }
-        nav{
-            border: 2px;
-            border-color: rgb(220, 128, 179);
-            border-style: solid;
-            height: 500px;
-            width: 180px;
-            margin: 10px 0 10px 10px;
-            background-color: #f2bae7;
-            padding-left: 10px;
-            float: left;
+        .menu-baslik img {
+            width: 20px;
         }
-        
-        li{
+        .menu-grup {
+            margin-bottom: 14px;
+        }
+        .menu-grup strong {
+            display: block;
+            margin-left: 6px;
+            font-size: 17px;
+            font-style: italic;
+        }
+        nav ul {
+            margin: 6px 0 0 0;
+            padding-left: 22px;
+        }
+        nav li {
             font-style: italic;
             font-weight: bold;
+            margin-bottom: 4px;
         }
-        a{
+        a {
             text-decoration: none;
             color: black;
         }
-        span img{
-            width: 20px;
-            margin-top: 30px;
-            margin-right: 7px;
+        a:hover {
+            text-decoration: underline;
         }
-        .divclass{
-             height: 500px; 
-             margin: 10px 10px 0 250px; 
-             border: 2px; 
-             border-style: solid; 
-             border-color: rgb(220, 128, 179); 
-             background-color: rgb(255, 181, 255);
-        }
-        li{
+        .anasayfa-link {
+            display: inline-block;
+            margin: 10px 0 0 6px;
             font-style: italic;
             font-weight: bold;
+            font-size: 17px;
         }
-        header img{
-            width: 70px;
-            border-radius: 35px;
+        .divclass {
+            flex: 1;
+            min-height: 500px;
+            padding: 20px;
+            border: 2px solid rgb(220, 128, 179);
+            background-color: rgb(255, 181, 255);
+            overflow: hidden;
+        }
+        .divclass h2 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            font-family: "Lucida Handwriting", cursive;
+            margin-top: 0;
+        }
+        .divclass img {
             float: left;
-            margin: 5px 0 0 50px;
+            margin: 0 20px 10px 0;
+            width: 330px;
+            max-width: 100%;
+            height: auto;
+            border: 2px solid rgb(220, 128, 179);
+        }
+        .eser-metin {
+            font-family: "Cinzel", serif;
+            font-style: italic;
+            font-weight: bold;
+            line-height: 1.6;
+            text-align: justify;
+        }
+        footer {
+            width: 98%;
+            margin: 10px auto;
+            text-align: right;
+            background-color: #f2bae7;
+            padding: 14px 20px;
+            font-style: italic;
+            font-weight: bold;
+            border: 2px solid rgb(220, 128, 179);
         }
     </style>
 </head>
 <body>
     <header>
-        <img src="icon.webp" alt="">
-    
-    <b><p>Pastel Sanat</p></b>
-</header>
+        <img src="icon.webp" alt="Pastel Sanat Logo">
+        <h1>Pastel Sanat</h1>
+        <a href="#" class="giris">Giriş Yap</a>
+    </header>
 
-    <div style="clear: both;"></div>
-    <nav>
-        <span><img src="menu.png" alt="Menü Çubuğu"></span><span style="font-size: 20px; margin-top: 0px; font-style: italic;"><b>MENÜ</b></span>
-        <br><br>
-        <span style="margin: 10px 0 0 14px;"><b>Ressamlar</b>
-        <ul>
-            <a href="#"><li>Vincente Van Gogh</li></a>
-            <a href="#"><li>Leonardo Da Vinci</li></a>
-            <a href="#"><li>Rafaello Sanzio</li></a>
-            <a href="#"><li>Salvador Dali</li></a>
-        </ul>
-    </span>
-    <br>
-    <span style="margin: 10px 0 0 14px;"><b>Tablolar</b>
-        <ul>
-            <a href="#"><li>İnci Küpeli Kız</li></a>
-            <a href="#"><li>Yıldızlı Gece</li></a>
-            <a href="#"><li>Belleğin Azmi</li></a>
-        </ul>
-    </span>
-    <span style="margin: 10px 0 0 14px;"><b>Kitaplar</b>
-        <ul>
-            <a href="#"><li>Sanatın Öyküsü</li></a>
-            <a href="#"><li>Çağdaş Sanatın Sahterkarlığı</li></a>
-            <a href="#"><li>Retrospektif</li></a>
-        </ul>
-    </span>
-    <span style="margin: 10px 0 0 17px; font-style: italic;"><b><a href="sayfa1.html">Ana Sayfa</a></b></span>
-    </nav>
-    <div class="divclass">
-        <center><p style="font-size: 25px; font-weight: bold; font-family: Lucida Handwriting;">Yıldızlı Gece</p></center>
-        <img style="margin-left: 10px; float: left; margin-right: 20px; width: 330px; height: 403px;" src="Yıldızlı gece.jpg" alt="Yıldızlı Gece">
-        <span style="font-family: 'Cinzel', serif; font-style: italic;; font-weight: bold;">Yıldızlı Gece (Felemenkçe: De sterrennacht), Hollandalı art izlenimci ressam Vincent van Gogh tarafından yapılan yağlı boya tablo. Haziran 1889'da yaptığı tabloda ressam, sanatoryumdaki odasının doğuya bakan pencereden görünen Saint-Rémy-de-Provence köyünün gün doğuşundan hemen önceki görünüşünü resmetmiştir.
+    <div class="icerik-alani">
+        <nav>
+            <div class="menu-baslik">
+                <img src="menu.png" alt="Menü Çubuğu">
+                <span>MENÜ</span>
+            </div>
 
-            Tablo, 1941 yılından beri New York'taki Museum of Modern Art müzesinin kalıcı koleksiyonunda bulunmaktadır. Van Gogh'un en ünlü eserleriden biri olan Yıldızlı Gece, aynı zamanda Batı kültürünün en ünlü tablolarından biridir. Van Gogh'un gece gökyüzü, dalgalanan bir enerji alanıdır. Patlayan yıldızların altında, köy sessiz bir düzen yeridir. Toprak ve gökyüzünü birbirine bağlayan aleve benzer selvi, geleneksel olarak mezarlıklar ve yasla ilişkilendirilen bir ağaçtır. Ancak van Gogh için ölüm uğursuz değildi. "Yıldızlara bakmak beni her zaman hayal ettiriyor" dedi, "Neden kendi kendime soruyorum, gökyüzünün parıldayan noktaları, Fransa haritasındaki siyah noktalar kadar erişilebilir olmasın? Tıpkı trene bindiğimiz gibi. Tarascon'a ya da Rouen'e gidersek, bir yıldıza ulaşmak için ölümü göze alırız." 
+            <div class="menu-grup">
+                <strong>Ressamlar</strong>
+                <ul>
+                    <li><a href="sayfa2.html">Vincent van Gogh</a></li>
+                    <li><a href="#">Leonardo Da Vinci</a></li>
+                    <li><a href="#">Raffaello Sanzio</a></li>
+                    <li><a href="#">Salvador Dalí</a></li>
+                </ul>
+            </div>
 
-            Sanatçı deneyimlerini kardeşi Theo'ya şöyle yazdı: "Bu sabah penceremden ülkeyi güneş doğmadan çok önce gördüm, çok büyük görünen sabah yıldızından başka hiçbir şey yoktu." Bu sabah yıldızı veya Venüs, Yıldızlı Gece'de merkezin hemen solundaki büyük beyaz yıldız olabilir. Öte yandan mezra icat edilir ve kilise kulesi van Gogh'un anavatanı olan Hollanda'yı çağrıştırır. Resim, gündüz arkadaşı Zeytin Ağaçları gibi, hayal gücüne ve hafızaya dayanmaktadır. Bu son derece yüklü resimde olduğu gibi, empresyonist doğaya gerçeğin doktrinini, huzursuz duygu ve yoğun renk lehine bırakarak, van Gogh, eserini sonraki tüm Ekspresyonist resim için bir mihenk taşı yaptı.</span>
+            <div class="menu-grup">
+                <strong>Tablolar</strong>
+                <ul>
+                    <li><a href="#">İnci Küpeli Kız</a></li>
+                    <li><a href="sayfa3.html">Yıldızlı Gece</a></li>
+                    <li><a href="#">Belleğin Azmi</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-grup">
+                <strong>Kitaplar</strong>
+                <ul>
+                    <li><a href="#">Sanatın Öyküsü</a></li>
+                    <li><a href="#">Çağdaş Sanatın Sahtekarlığı</a></li>
+                    <li><a href="#">Retrospektif</a></li>
+                </ul>
+            </div>
+
+            <a href="sayfa1.html" class="anasayfa-link">Ana Sayfa</a>
+        </nav>
+
+        <main class="divclass">
+            <h2>Yıldızlı Gece</h2>
+            <img src="Yıldızlı gece.jpg" alt="Yıldızlı Gece">
+            <p class="eser-metin">
+                Yıldızlı Gece (Felemenkçe: De sterrennacht), Hollandalı art izlenimci ressam Vincent van Gogh tarafından yapılan yağlı boya tablodur. Haziran 1889'da yaptığı tabloda ressam, sanatoryumdaki odasının doğuya bakan penceresinden görünen Saint-Rémy-de-Provence köyünün gün doğuşundan hemen önceki görünüşünü resmetmiştir.
+            </p>
+            <p class="eser-metin">
+                Tablo, 1941 yılından beri New York'taki Museum of Modern Art müzesinin kalıcı koleksiyonunda bulunmaktadır. Van Gogh'un en ünlü eserlerinden biri olan Yıldızlı Gece, aynı zamanda Batı kültürünün en ünlü tablolarından biridir. Van Gogh'un gece gökyüzü, dalgalanan bir enerji alanıdır. Patlayan yıldızların altında, köy sessiz bir düzen yeridir. Toprak ve gökyüzünü birbirine bağlayan aleve benzer selvi, geleneksel olarak mezarlıklar ve yasla ilişkilendirilen bir ağaçtır. Ancak van Gogh için ölüm uğursuz değildi. "Yıldızlara bakmak beni her zaman hayal ettiriyor" dedi, "Neden kendi kendime soruyorum, gökyüzünün parıldayan noktaları, Fransa haritasındaki siyah noktalar kadar erişilebilir olmasın? Tıpkı trene bindiğimiz gibi. Tarascon'a ya da Rouen'e gidersek, bir yıldıza ulaşmak için ölümü göze alırız."
+            </p>
+            <p class="eser-metin">
+                Sanatçı deneyimlerini kardeşi Theo'ya şöyle yazdı: "Bu sabah penceremden ülkeyi güneş doğmadan çok önce gördüm, çok büyük görünen sabah yıldızından başka hiçbir şey yoktu." Bu sabah yıldızı veya Venüs, Yıldızlı Gece'de merkezin hemen solundaki büyük beyaz yıldız olabilir. Öte yandan mezra icat edilir ve kilise kulesi van Gogh'un anavatanı olan Hollanda'yı çağrıştırır. Resim, gündüz arkadaşı Zeytin Ağaçları gibi, hayal gücüne ve hafızaya dayanmaktadır. Bu son derece yüklü resimde olduğu gibi, empresyonist doğaya gerçeğin doktrinini, huzursuz duygu ve yoğun renk lehine bırakarak van Gogh, eserini sonraki tüm Ekspresyonist resim için bir mihenk taşı yaptı.
+            </p>
+        </main>
     </div>
 
-    <section style="clear: both;"></section>
-<footer>
-    &copy;Tüm Hakları Saklıdır. <br>iletişim: 545 012 67 55 <br>mail: pastelsanat@gmail.com
-</footer>
+    <footer>
+        &copy; Tüm Hakları Saklıdır. <br>
+        İletişim: 545 012 67 55 <br>
+        Mail: pastelsanat@gmail.com
+    </footer>
 </body>
 </html>
